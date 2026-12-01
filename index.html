@@ -1,0 +1,605 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aayush Shenday — Portfolio</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="alternate icon" href="favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="description" content="Portfolio of Aayush Shenday, Computer Science & Engineering (AI) student and aspiring data scientist.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600;700&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- transparent fixed navbar: no background, the page shows through. Accent = the name's coral (nav.js) -->
+<header class="nav" data-tone="light">
+  <a class="nav__brand" href="#cover" data-go="cover" data-t="Aayush Shenday"><span>Aayush Shenday</span></a>
+  <nav class="nav__links" aria-label="Sections">
+    <a class="nav__link" href="#intro" data-go="intro" data-key="about" data-t="About"><span>About</span></a>
+    <a class="nav__link" href="#resume" data-go="resume" data-key="resume" data-t="Resume"><span>Resume</span></a>
+    <div class="nav__item" data-menu>
+      <a class="nav__link nav__link--menu" href="#summary" data-go="summary" data-key="projects" data-t="Projects" aria-haspopup="true" aria-expanded="false" aria-controls="nav-projects"><span>Projects</span><i class="nav__chev" aria-hidden="true"></i></a>
+      <ul class="nav__drop" id="nav-projects">
+        <li><a href="#p1" data-go="p1" data-proj="1" data-t="SCoPe"><span>SCoPe</span></a></li>
+        <li><a href="#p2" data-go="p2" data-proj="2" data-t="VoicePulse"><span>VoicePulse</span></a></li>
+        <li><a href="#p3" data-go="p3" data-proj="3" data-t="GearShift"><span>GearShift</span></a></li>
+      </ul>
+    </div>
+    <a class="nav__link" href="#contact" data-go="contact" data-key="contact" data-t="Contact"><span>Contact</span></a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- ============ P/01 — COVER ============ -->
+  <section class="page cover" id="cover" data-label="Cover">
+    <canvas class="cover__bubble" aria-hidden="true"></canvas>
+    <div class="cover__grain" aria-hidden="true"></div>
+
+    <!-- each letter is its own span so the bubble can reveal / glitch letters individually -->
+    <h1 class="cover__name" aria-label="Aayush Shenday">
+      <span class="cover__word" aria-hidden="true"><span class="ch" data-ch="A">A</span><span class="ch" data-ch="A">A</span><span class="ch" data-ch="Y">Y</span><span class="ch" data-ch="U">U</span><span class="ch" data-ch="S">S</span><span class="ch" data-ch="H">H</span></span>
+      <span class="cover__word" aria-hidden="true"><span class="ch" data-ch="S">S</span><span class="ch" data-ch="H">H</span><span class="ch" data-ch="E">E</span><span class="ch" data-ch="N">N</span><span class="ch" data-ch="D">D</span><span class="ch" data-ch="A">A</span><span class="ch" data-ch="Y">Y</span></span>
+    </h1>
+
+    <div class="cover__meta">
+      <p class="cover__who">Aayush Shenday</p>
+      <p class="cover__role">AI / ML Engineer</p>
+      <p>Amrita School of Computing</p>
+      <p>Kerala, India</p>
+    </div>
+
+    <a class="cover__scroll" href="#intro" aria-label="Scroll to introduction"><span></span></a>
+    <span class="cover-emoji talker talker--hover" aria-hidden="true">
+      <span class="cover-emoji__art">
+        <img class="cover-emoji__bear" src="assets/cover-emoji.webp" alt="" width="316" height="256">
+        <img class="cover-emoji__fx cover-emoji__hi" src="assets/cover-fx-hi.webp" alt="" width="96" height="71">
+        <img class="cover-emoji__fx cover-emoji__note-p" src="assets/cover-fx-pink.webp" alt="" width="46" height="43">
+        <img class="cover-emoji__fx cover-emoji__note-y" src="assets/cover-fx-yellow.webp" alt="" width="42" height="44">
+      </span>
+      <span class="talk-bubble"><b>Sup, scroll down :D</b></span>
+    </span>
+  </section>
+
+  <!-- ============ P/02 — INTRO ============ -->
+  <section class="page intro" id="intro" data-label="Intro">
+    <div class="page-label"><span>P/ 02</span><i></i><span>Intro</span></div>
+
+    <div class="intro__text">
+      <div class="heading" data-reveal>
+        <span class="ghost" aria-hidden="true" data-parallax="-0.12">Hello!</span>
+        <h2>Hello!</h2>
+        <span class="hi-emoji talker" aria-hidden="true">
+          <img src="assets/hi-emoji.webp" alt="" width="128" height="128">
+          <!-- little comic "waving" marks beside the board, shown on hover -->
+          <span class="talk-bubble"><b>Lookin' good mate</b></span>
+          <svg class="hi-emoji__marks" viewBox="0 0 128 128"><path d="M26 64l-9-7M24 74l-11-2M108 58l9-8M111 68l11-3"/></svg>
+        </span>
+      </div>
+
+      <h3 class="intro__name" data-reveal style="--d:.15s">I’m Aayush Shenday</h3>
+      <p class="intro__sub" data-reveal style="--d:.25s">4th year student of Computer Science &amp; Engineering (AI) at Amrita.<span class="intro__dates">Aug 2023 –</span></p>
+
+      <p class="intro__bio" data-reveal style="--d:.35s">
+        I'm endlessly curious about how data can explain the world, whether it's language, sound, molecules or decisions.<br>
+        I learn best by building, breaking things and figuring out why they work, and I'm happiest when a messy problem finally starts to make sense.<br>
+        My goal is to become a data scientist who turns raw data into insight people can trust and use.
+        Away from the screen, I'm still the same curious kid who wants to know how everything works.
+      </p>
+    </div>
+
+    <!-- PHOTO: replace this placeholder with <img class="intro__photo" src="assets/photo.png" alt="Aayush Shenday"> (transparent cut-out works best) -->
+    <div class="intro__media" data-reveal="photo">
+      <div class="placeholder placeholder--photo"><span>Your photo</span></div>
+    </div>
+  </section>
+
+  <!-- ============ P/03 — RESUME ============ -->
+  <section class="page resume" id="resume" data-label="Resume">
+    <div class="page-label"><span>P/ 03</span><i></i><span>Resume</span></div>
+
+    <div class="resume__col">
+      <div class="heading" data-reveal>
+        <span class="ghost" aria-hidden="true" data-parallax="-0.1">Resume.</span>
+        <h2>Resume.</h2>
+        <!-- Resume download: the bear is the button. Opens the resume's Google Drive download link. -->
+        <a class="resume-dl talker" href="https://drive.google.com/uc?export=download&id=1TBKc2VFxb67Yhy4ZIylkAlyyLqcv-fdq" download aria-label="Download my resume (PDF)">
+          <!-- the same picture twice: the body, and the arm + arrow cut out so it can wave on its own -->
+          <span class="bear" aria-hidden="true">
+            <img class="bear__body" src="assets/resume-emoji.webp" alt="" width="128" height="128">
+            <img class="bear__arm" src="assets/resume-emoji.webp" alt="" width="128" height="128">
+            <svg class="bear__star bear__star--1" viewBox="0 0 20 20"><path d="M10 0c.8 5.2 4.8 9.2 10 10-5.2.8-9.2 4.8-10 10-.8-5.2-4.8-9.2-10-10 5.2-.8 9.2-4.8 10-10z"/></svg>
+            <svg class="bear__star bear__star--2" viewBox="0 0 20 20"><path d="M10 0c.8 5.2 4.8 9.2 10 10-5.2.8-9.2 4.8-10 10-.8-5.2-4.8-9.2-10-10 5.2-.8 9.2-4.8 10-10z"/></svg>
+            <svg class="bear__star bear__star--3" viewBox="0 0 20 20"><path d="M10 0c.8 5.2 4.8 9.2 10 10-5.2.8-9.2 4.8-10 10-.8-5.2-4.8-9.2-10-10 5.2-.8 9.2-4.8 10-10z"/></svg>
+          </span>
+          <!-- comic speech bubble: pops up when the bear scrolls into view, and on hover -->
+          <span class="talk-bubble"><b>Click me!</b><small>to download my resume</small></span>
+        </a>
+      </div>
+
+      <!-- Education now lives in the Intro; this slot holds the hackathon win. -->
+      <div class="block" data-reveal style="--d:.1s">
+        <h3 class="block__title block__title--emote">Achievements
+          <!-- animated milk-bear emote; a "GG!" bubble pops up on hover only -->
+          <span class="award-emote talker" aria-hidden="true">
+            <img src="assets/gg-emoji.webp" alt="" width="96" height="96">
+            <span class="talk-bubble"><b>GG!</b></span>
+          </span>
+        </h3>
+        <article class="award">
+          <h4>First Place, BFSI &amp; FinTech track
+            <a class="award__link" href="https://lnkd.in/p/dYiSjCUZ" target="_blank" rel="noopener" aria-label="View the hackathon post on LinkedIn (opens in a new tab)" title="View the post on LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+          </h4>
+          <p class="meta">Amrita Vishwa Vidyapeetham × NitroStack × WeKan Hackathon 2026 &nbsp;·&nbsp; 24 hours &nbsp;·&nbsp; Amritapuri</p>
+          <p>Won first place with <b>Vitta</b>, a compliant loan origination flow built as an MCP capability layer. It replaces the usual multi-page KYC and loan forms with one conversation, giving next-step guidance and interactive widgets along the way.</p>
+        </article>
+      </div>
+    </div>
+
+    <div class="resume__col resume__col--right">
+      <div class="block" data-reveal style="--d:.15s">
+        <h3 class="block__title block__title--lg block__title--emote">Experiences
+          <!-- animated milk-bear emote (background cut out); "Grinding fr" bubble, shown on scroll-in and hover -->
+          <span class="award-emote award-emote--wide talker" aria-hidden="true">
+            <img src="assets/exp-emoji.webp" alt="" width="297" height="236">
+            <span class="talk-bubble"><b>Grinding fr</b></span>
+          </span>
+        </h3>
+
+        <article class="exp">
+          <div class="exp__head">
+            <div>
+              <h4>FREED</h4>
+              <p class="meta">Data Science and Machine Learning Intern &nbsp;|&nbsp; January 2026 – April 2026 &nbsp;·&nbsp; Remote</p>
+            </div>
+            <a class="exp__cert" href="https://drive.google.com/file/d/1G-Kv4BVycVF3fRDzDWNJvjs78f6xjXvn/view?usp=drivesdk" target="_blank" rel="noopener" aria-label="View internship certificate (opens in a new tab)" title="Internship certificate">
+              <img src="https://drive.google.com/thumbnail?id=1G-Kv4BVycVF3fRDzDWNJvjs78f6xjXvn&amp;sz=w400" alt="Internship certificate preview" loading="lazy" referrerpolicy="no-referrer">
+            </a>
+          </div>
+          <p>Built VoicePulse, a multilingual voice sentiment analysis platform: upload a customer call and get who spoke, how the customer felt, and a brief for the support agent.</p>
+          <ul>
+            <li><b>Speech pipeline:</b> transcription with WhisperX (word-level alignment, automatic language detection) with subtitles for each call, and speaker diarization with Pyannote to split customer from agent.</li>
+            <li><b>Sentiment:</b> five-way classification (Positive, Satisfied, Neutral, Negative, Frustrated) using LLaMA 3.1 through the Groq API, with a local DeBERTa-v3 zero-shot fallback; regex-based extraction of complaints, suggestions and praise; LLM-generated agent briefs.</li>
+            <li><b>Backend:</b> FastAPI with Celery and Redis for asynchronous GPU jobs, MongoDB for calls, customers and critiques; about 60–90 seconds per call.</li>
+            <li><b>Dashboard:</b> Vue 3 and Chart.js interface with upload, sentiment graphs, critique and agent views.</li>
+            <li><b>Results:</b> tested on about 300 calls in 9 languages (Hindi, Bengali, Marathi, Kannada, Tamil, Telugu, Odia, Malayalam and English). The sentiment tag matched our manual labels on about 92% of calls, with an average model confidence of 0.93.</li>
+          </ul>        </article>
+      </div>
+    </div>
+
+    <div class="resume__skills">
+      <h3 class="block__title" data-reveal>Tools &amp; Software</h3>
+      <div class="skills">
+        <div class="skill-group" data-reveal style="--d:0.04s">
+          <h4>Languages &amp; Frameworks</h4>
+          <ul class="tools">
+            <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/python.svg" alt="" loading="lazy">Python</li>
+            <li>SQL</li>
+            <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/openjdk.svg" alt="" loading="lazy">Java</li>
+            <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/c.svg" alt="" loading="lazy">C</li>
+            <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/scala.svg" alt="" loading="lazy">Scala</li>
+            <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/rust.svg" alt="" loading="lazy">Rust</li>
+            <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/go.svg" alt="" loading="lazy">Go</li>
+            <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/fastapi.svg" alt="" loading="lazy">FastAPI</li>
+            <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/flask.svg" alt="" loading="lazy">Flask</li>
+            <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/streamlit.svg" alt="" loading="lazy">Streamlit</li>
+            <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/react.svg" alt="" loading="lazy">React</li>
+          </ul>
+        </div>
+        <div class="skill-group" data-reveal style="--d:0.1s">
+          <h4>Data Analysis &amp; Databases</h4>
+          <ul class="tools">
+            <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/pandas.svg" alt="" loading="lazy">Pandas</li>
+            <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/numpy.svg" alt="" loading="lazy">NumPy</li>
+            <li><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/matplotlib/matplotlib-original.svg" alt="" loading="lazy">Matplotlib</li>
+            <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/plotly.svg" alt="" loading="lazy">Plotly</li>
+            <li>Power BI</li>
+            <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/tableau.svg" alt="" loading="lazy">Tableau</li>
+            <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/postgresql.svg" alt="" loading="lazy">PostgreSQL</li>
+            <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/mongodb.svg" alt="" loading="lazy">MongoDB</li>
+            <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/git.svg" alt="" loading="lazy">Git</li>
+            <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/jupyter.svg" alt="" loading="lazy">Jupyter</li>
+          </ul>
+        </div>
+        <div class="skill-group" data-reveal style="--d:0.16s">
+          <h4>Machine Learning &amp; Deep Learning</h4>
+          <ul class="tools">
+            <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/scikitlearn.svg" alt="" loading="lazy">Scikit-learn</li>
+            <li>XGBoost</li>
+            <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/pytorch.svg" alt="" loading="lazy">PyTorch</li>
+            <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/tensorflow.svg" alt="" loading="lazy">TensorFlow</li>
+            <li>LightGBM</li>
+            <li>CatBoost</li>
+            <li>Deep Learning</li>
+            <li>Computer Vision</li>
+            <li>Classification</li>
+            <li>Regression</li>
+            <li>Clustering</li>
+            <li>Anomaly Detection</li>
+            <li>Predictive Modeling</li>
+            <li>Feature Engineering</li>
+            <li>Time-Series Forecasting</li>
+            <li>Statistical Analysis</li>
+            <li>Causal Inference</li>
+            <li>Bayesian Optimization</li>
+            <li>Hyperparameter Tuning</li>
+            <li>Model Evaluation</li>
+            <li>Model Interpretability</li>
+          </ul>
+        </div>
+        <div class="skill-group" data-reveal style="--d:0.22s">
+          <h4>Generative AI &amp; NLP</h4>
+          <ul class="tools">
+            <li>NLP</li>
+            <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/huggingface.svg" alt="" loading="lazy">Hugging Face</li>
+            <li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/langchain.svg" alt="" loading="lazy">LangChain</li>
+            <li>LLMs</li>
+            <li>RAG</li>
+            <li>Prompt Engineering</li>
+            <li>Fine-tuning</li>
+            <li>Speech Recognition</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ P/04 — SUMMARY ============ -->
+  <section class="page summary" id="summary" data-label="Summary">
+    <div class="page-label"><span>P/ 04</span><i></i><span>Summary</span></div>
+
+    <div class="summary__inner">
+    <div class="heading summary__heading" data-reveal>
+      <span class="ghost" aria-hidden="true" data-parallax="-0.1">Projects.</span>
+      <h2>Projects.</h2>
+      <span class="milk-emoji talker" aria-hidden="true">
+        <img src="assets/milk-emoji.gif" alt="" width="200" height="158">
+        <span class="talk-bubble"><b>Vibing to code</b></span>
+      </span>
+    </div>
+
+    <ol class="toc">
+      <li data-reveal><a href="#p1"><span class="toc__t"><b>SCoPe.</b><em>Which imagined steps can a planner trust?</em></span><i class="toc__line"></i><span class="toc__p">P/ 05</span></a></li>
+      <li data-reveal style="--d:.08s"><a href="#p2"><span class="toc__t"><b>VoicePulse.</b><em>Every customer call, read for emotion</em></span><i class="toc__line"></i><span class="toc__p">P/ 07</span></a></li>
+      <li data-reveal style="--d:.16s"><a href="#p3"><span class="toc__t"><b>GearShift.</b><em>An Aston Martin showroom in your pocket</em></span><i class="toc__line"></i><span class="toc__p">P/ 09</span></a></li>
+    </ol>
+    </div>
+  </section>
+
+  <!--
+    ============ PROJECTS ============
+    Each project = a hero page + a detail page.
+    Hero theme: class "project--dark" or "project--light". Accent colour: style="--accent:#xxxxxx".
+    Replace each .placeholder--hero with <img class="project__img" src="assets/..." alt="...">.
+  -->
+
+  <!-- P/05 — PROJECT 01 HERO: SCoPe -->
+  <section class="page project project--dark" id="p1" data-project="01" data-project-name="SCoPe" style="--accent:#b8673f">
+    <div class="page-label"><span>P/ 05</span><i></i><span>SCoPe</span></div>
+    <div class="project__media" data-parallax="0.08">
+      <canvas class="project__art scope-plan" width="1000" height="600" aria-hidden="true"></canvas>
+    </div>
+    <div class="project__text">
+      <div class="heading" data-reveal>
+        <span class="ghost ghost--num" aria-hidden="true">/01</span>
+        <h2>SCoPe.</h2>
+      </div>
+      <p class="project__tag" data-reveal style="--d:.12s">Which imagined steps can a planner trust?</p>
+      <span class="accent-line" data-reveal="line" style="--d:.22s"></span>
+      <p class="project__desc" data-reveal style="--d:.3s">A reinforcement learning research project. We planned with a frozen world model, DINO-WM, and tested training-free scores that flag the imagined steps most likely to be wrong.</p>
+      <a class="project__link" data-reveal style="--d:.38s" href="https://github.com/AayuShen/SCoPe-Trust-Region-Latent-Planning" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+    </div>
+  </section>
+
+  <!-- P/06 — PROJECT 01 DETAIL: SCoPe -->
+  <section class="page detail" id="p1-detail" data-project="01">
+    <div class="page-label"><span>P/ 06</span><i></i><span>SCoPe</span></div>
+    <div class="detail__text">
+      <h3 class="detail__title" data-reveal>Trust, step by step.</h3>
+      <p class="detail__sub" data-reveal style="--d:.08s">Method and results</p>
+
+      <ol class="steps">
+        <li data-reveal style="--d:.15s"><span class="steps__icon"><svg viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="10" rx="1.5"/><path d="M8 7V5M12 7V5M16 7V5M8 19v-2M12 19v-2M16 19v-2"/></svg></span><b>1.</b><small>Reproduced DINO-WM on an 8 GB laptop GPU</small></li>
+        <li data-reveal style="--d:.22s"><span class="steps__icon"><svg viewBox="0 0 24 24"><path d="M4 12c5 0 8-4 16-6M4 12h16M4 12c5 0 8 4 16 6"/></svg></span><b>2.</b><small>The planner imagines 5 steps ahead</small></li>
+        <li data-reveal style="--d:.29s"><span class="steps__icon"><svg viewBox="0 0 24 24"><path d="M5 16a7 7 0 1 1 14 0"/><path d="M12 16l3.5-4.5"/></svg></span><b>3.</b><small>Training-free trust score for every step</small></li>
+        <li data-reveal style="--d:.36s"><span class="steps__icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M8.5 12.2l2.4 2.4 4.6-5"/></svg></span><b>4.</b><small>Checked against the real simulator</small></li>
+      </ol>
+
+      <p data-reveal style="--d:.42s">We first reproduced DINO-WM's planning results on a laptop GPU (<span class="count" data-count="90">90</span>% success on Push-T, <span class="count" data-count="95">95</span>% on Wall) and sped up its rollouts. We then recorded <span class="count" data-count="76800">76,800</span> imagined steps on Push-T across three seeds and compared every trust score with the real error from the simulator.</p>
+      <p data-reveal style="--d:.48s">MC-dropout spotted the wrong steps best, while the planner's own cost was no better than chance. Using the scores to filter plans offline did not raise the success rate: an honest negative result that points to what to try next.</p>
+      <p class="detail__stack" data-reveal style="--d:.54s">PyTorch · DINOv2 · CEM / MPC · MuJoCo · Hydra · bootstrap CIs</p>
+    </div>
+
+    <figure class="detail__media chart-card" data-reveal="photo">
+      <figcaption>
+        <b>How well each score predicts real error</b>
+        <span>AUROC on 76,800 imagined steps, Push-T, 3 seeds. Lines show 95% confidence intervals.</span>
+      </figcaption>
+      <svg class="dotplot" viewBox="0 0 360 272" role="img" aria-label="AUROC by trust score: MC-dropout 0.86, distance from start 0.79, action perturbation 0.66, distance to training data 0.62, planner cost 0.51, image perturbation 0.50. Chance is 0.50.">
+        <g class="dotplot__grid">
+          <line x1="215.5" y1="20" x2="215.5" y2="240"/><line x1="248.2" y1="20" x2="248.2" y2="240"/>
+          <line x1="280.9" y1="20" x2="280.9" y2="240"/><line x1="313.6" y1="20" x2="313.6" y2="240"/>
+        </g>
+        <line class="dotplot__chance" x1="182.7" y1="16" x2="182.7" y2="240"/>
+        <text class="dotplot__note" x="182.7" y="11" text-anchor="middle">chance</text>
+
+        <g class="dotplot__row is-best"><title>MC-dropout: AUROC 0.863 (95% CI 0.845–0.880)</title>
+          <rect class="hit" x="0" y="26" width="360" height="28"/>
+          <text class="lbl" x="0" y="44">MC-dropout</text>
+          <line class="ci" x1="295.6" y1="40" x2="307.1" y2="40"/><circle cx="301.5" cy="40" r="5"/>
+          <text class="val" x="360" y="44" text-anchor="end">0.86</text></g>
+        <g class="dotplot__row"><title>Distance from start (control): AUROC 0.790 (95% CI 0.761–0.818)</title>
+          <rect class="hit" x="0" y="62" width="360" height="28"/>
+          <text class="lbl" x="0" y="80">Distance from start</text>
+          <line class="ci" x1="268.1" y1="76" x2="286.8" y2="76"/><circle cx="277.6" cy="76" r="4.5"/>
+          <text class="val" x="360" y="80" text-anchor="end">0.79</text></g>
+        <g class="dotplot__row"><title>Action perturbation: AUROC 0.657 (95% CI 0.638–0.674)</title>
+          <rect class="hit" x="0" y="98" width="360" height="28"/>
+          <text class="lbl" x="0" y="116">Action perturbation</text>
+          <line class="ci" x1="227.9" y1="112" x2="239.7" y2="112"/><circle cx="234.1" cy="112" r="4.5"/>
+          <text class="val" x="360" y="116" text-anchor="end">0.66</text></g>
+        <g class="dotplot__row"><title>Distance to training data: AUROC 0.619 (95% CI 0.563–0.664)</title>
+          <rect class="hit" x="0" y="134" width="360" height="28"/>
+          <text class="lbl" x="0" y="152">Distance to training data</text>
+          <line class="ci" x1="203.3" y1="148" x2="236.4" y2="148"/><circle cx="221.7" cy="148" r="4.5"/>
+          <text class="val" x="360" y="152" text-anchor="end">0.62</text></g>
+        <g class="dotplot__row"><title>Planner cost: AUROC 0.511 (95% CI 0.475–0.551)</title>
+          <rect class="hit" x="0" y="170" width="360" height="28"/>
+          <text class="lbl" x="0" y="188">Planner cost</text>
+          <line class="ci" x1="174.5" y1="184" x2="199.4" y2="184"/><circle cx="186.3" cy="184" r="4.5"/>
+          <text class="val" x="360" y="188" text-anchor="end">0.51</text></g>
+        <g class="dotplot__row"><title>Image perturbation: AUROC 0.496 (95% CI 0.440–0.546)</title>
+          <rect class="hit" x="0" y="206" width="360" height="28"/>
+          <text class="lbl" x="0" y="224">Image perturbation</text>
+          <line class="ci" x1="163.1" y1="220" x2="197.8" y2="220"/><circle cx="181.4" cy="220" r="4.5"/>
+          <text class="val" x="360" y="224" text-anchor="end">0.50</text></g>
+
+        <g class="dotplot__axis">
+          <text x="182.7" y="262" text-anchor="middle">0.5</text><text x="215.5" y="262" text-anchor="middle">0.6</text>
+          <text x="248.2" y="262" text-anchor="middle">0.7</text><text x="280.9" y="262" text-anchor="middle">0.8</text>
+          <text x="313.6" y="262" text-anchor="middle">0.9</text>
+        </g>
+      </svg>
+    </figure>
+  </section>
+
+  <!-- P/07 — PROJECT 02 HERO: VoicePulse (FREED internship) — real app screenshots from github.com/AayuShen/sentiment-pulse-analyzer -->
+  <section class="page project project--dark project--vp" id="p2" data-project="02" data-project-name="VoicePulse" style="--accent:#d9984a">
+    <div class="page-label"><span>P/ 07</span><i></i><span>VoicePulse</span></div>
+    <!-- a private call, seen as light: two voices braid, separate, the customer's passes through five shades, then the brief settles (voicepulse-hero.js) -->
+    <div class="project__media vp-hero" aria-hidden="true">
+      <canvas class="vp-scene"></canvas>
+    </div>
+    <div class="project__text">
+      <div class="heading" data-reveal>
+        <span class="ghost ghost--num" aria-hidden="true">/02</span>
+        <h2>VoicePulse.</h2>
+      </div>
+      <p class="project__tag" data-reveal style="--d:.12s">“Every customer call, read for emotion”</p>
+      <span class="accent-line" data-reveal="line" style="--d:.22s"></span>
+      <p class="project__desc" data-reveal style="--d:.3s">Built during my machine learning internship at FREED. Upload a customer call and VoicePulse transcribes it, separates the customer from the agent, tags how the customer felt in one of five shades, and writes a brief for the next agent.</p>
+      <p class="project__meta" data-reveal style="--d:.36s">Data Science and Machine Learning Intern <i></i> FREED <i></i> Jan – Apr 2026</p>
+      <a class="project__link" data-reveal style="--d:.42s" href="https://github.com/AayuShen/sentiment-pulse-analyzer" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+    </div>
+  </section>
+
+  <!-- P/08 — PROJECT 02 DETAIL: VoicePulse -->
+  <section class="page detail detail--dark detail--vp" id="p2-detail" data-project="02">
+    <div class="page-label"><span>P/ 08</span><i></i><span>VoicePulse</span></div>
+    <div class="detail__text">
+      <h3 class="detail__title" data-reveal>From raw audio to a briefing.</h3>
+      <p class="detail__sub" data-reveal style="--d:.08s">A five-stage pipeline · Python · Vue 3</p>
+      <ol class="steps steps--5">
+        <li data-reveal data-screen="0" style="--d:.15s"><span class="steps__icon"><svg viewBox="0 0 24 24"><path d="M4 12h1M7.5 9v6M11 5.5v13M14.5 8.5v7M18 10.5v3M20.5 12h.01"/></svg></span><b>1.</b><small>Transcription with WhisperX</small></li>
+        <li data-reveal data-screen="4" style="--d:.21s"><span class="steps__icon"><svg viewBox="0 0 24 24"><circle cx="8.5" cy="8" r="3"/><path d="M3.5 19c.6-3 2.6-4.6 5-4.6s4.4 1.6 5 4.6"/><path d="M16 5.2a2.8 2.8 0 0 1 0 5.6M16.8 14.6c2 .4 3.3 1.9 3.7 4.4"/></svg></span><b>2.</b><small>Who spoke, with Pyannote</small></li>
+        <li data-reveal data-screen="1" style="--d:.27s"><span class="steps__icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M8.6 14.4c1.9 1.9 4.9 1.9 6.8 0M9.2 9.6h.01M14.8 9.6h.01"/></svg></span><b>3.</b><small>Five-way sentiment tag</small></li>
+        <li data-reveal data-screen="2" style="--d:.33s"><span class="steps__icon"><svg viewBox="0 0 24 24"><path d="M4.5 5.5h15v10h-9.5l-5.5 4z"/><path d="M8.5 9.5h7M8.5 12.5h4"/></svg></span><b>4.</b><small>Complaints, praise and ideas</small></li>
+        <li data-reveal data-screen="3" style="--d:.39s"><span class="steps__icon"><svg viewBox="0 0 24 24"><path d="M7 3.5h7l4 4v13H7z"/><path d="M14 3.5v4h4M10 12h5M10 15.5h5"/></svg></span><b>5.</b><small>A brief for the next agent</small></li>
+      </ol>
+      <p data-reveal style="--d:.45s">Each recording runs as a background job. FastAPI hands it to a Celery worker, which transcribes it with WhisperX and adds subtitles for the call, separates customer from agent with Pyannote, and asks LLaMA 3.1 on Groq to tag the call as Positive, Satisfied, Neutral, Negative or Frustrated. A local DeBERTa-v3 model takes over if Groq is unavailable.</p>
+      <p data-reveal style="--d:.51s">Results are stored in MongoDB and shown in a Vue 3 dashboard: sentiment trends, a heatmap, customer profiles with AI briefs, and agent talk-time ratios. I tested it on about 300 calls in 9 languages, mostly Hindi, plus Bengali, Marathi, Kannada, Tamil, Telugu, Odia, Malayalam and English. The sentiment tag matched our manual labels on about 92% of calls, with an average model confidence of 0.93, at about 60–90 seconds per call.</p>
+      <p class="detail__stack" data-reveal style="--d:.57s">Python · WhisperX · Pyannote · Groq LLaMA 3.1 · DeBERTa-v3 · FastAPI · Celery · Redis · MongoDB · Vue 3 · Chart.js</p>
+    </div>
+    <!-- the real app screens, walked through like the pipeline: showcase.js drives it -->
+    <div class="detail__media vp-tour" data-reveal="photo">
+      <div class="vp-tour__rail" role="tablist" aria-label="VoicePulse screens">
+        <span class="vp-tour__strip"><i class="vp-tour__fill"></i><i class="vp-tour__head"></i></span>
+      </div>
+      <div class="vp-tour__stage">
+        <figure class="vp-win vp-shot" data-name="Upload" data-route="/upload" style="--pan:-38.9%"><div class="vp-win__bar"><i></i><i></i><i></i><span>localhost:5173/upload</span></div><div class="vp-win__view"><img src="assets/voicepulse/upload.webp" alt="VoicePulse upload screen: customers with their call recordings, each processed to 100%" width="1210" height="1300" loading="lazy"></div></figure>
+        <figure class="vp-win vp-shot" data-name="Dashboard" data-route="/" style="--pan:-42%"><div class="vp-win__bar"><i></i><i></i><i></i><span>localhost:5173/</span></div><div class="vp-win__view"><img src="assets/voicepulse/dashboard.webp" alt="VoicePulse dashboard: calls analysed, average confidence 0.933, sentiment distribution, heatmap and weekly donut chart" width="1210" height="1370" loading="lazy"></div></figure>
+        <figure class="vp-win vp-shot" data-name="Graphs" data-route="/graphs" style="--pan:-51.1%"><div class="vp-win__bar"><i></i><i></i><i></i><span>localhost:5173/graphs</span></div><div class="vp-win__view"><img src="assets/voicepulse/graphs.webp" alt="VoicePulse graphs: sentiment distribution, weekly trend, this week's donut chart and topic distribution" width="1210" height="1625" loading="lazy"></div></figure>
+        <figure class="vp-win vp-shot" data-name="Customer Intel" data-route="/customers" style="--pan:-15.8%"><div class="vp-win__bar"><i></i><i></i><i></i><span>localhost:5173/customers</span></div><div class="vp-win__view"><img src="assets/voicepulse/intel.webp" alt="VoicePulse customer intel: each customer's calls, average score, last call and feedback tags" width="1210" height="943" loading="lazy"></div></figure>
+        <figure class="vp-win vp-shot" data-name="Agents" data-route="/agents" style="--pan:-10.9%"><div class="vp-win__bar"><i></i><i></i><i></i><span>localhost:5173/agents</span></div><div class="vp-win__view"><img src="assets/voicepulse/agents.webp" alt="VoicePulse agent performance: call-by-call tag, score, agent and customer talk ratio and duration" width="1210" height="891" loading="lazy"></div></figure>
+      </div>
+      <p class="vp-tour__cap"><span class="vp-tour__num">01 / 05</span><i></i><b class="vp-tour__name">Upload</b></p>
+    </div>
+  </section>
+
+  <!-- P/09 — PROJECT 03 HERO: GearShift -->
+  <section class="page project project--dark project--showroom" id="p3" data-project="03" data-project-name="GearShift" style="--accent:#d9a55a">
+    <div class="page-label"><span>P/ 09</span><i></i><span>GearShift</span></div>
+    <!-- 3D showroom: a real glTF Aston Martin Vantage rendered with Three.js (showroom/showroom.js) -->
+    <div class="project__media showroom" data-state="idle">
+      <canvas class="showroom__canvas" aria-label="3D Aston Martin Vantage. Drag to rotate, scroll to zoom, double-click to reset the view."></canvas>
+
+      <div class="showroom__loader" role="status">
+        <p class="showroom__loader-make">Aston Martin</p>
+        <span class="showroom__loader-bar"><i></i></span>
+        <p class="showroom__loader-text">Preparing the showroom <b>0%</b></p>
+      </div>
+      <div class="showroom__fallback" hidden>
+        <p><b>The 3D showroom needs WebGL.</b> Your browser or device has it turned off, so the car can't be shown here.</p>
+      </div>
+
+      <div class="showroom__hud">
+        <header class="showroom__title">
+          <p class="showroom__make">Aston Martin</p>
+          <h3 class="showroom__model">Vantage</h3>
+          <p class="showroom__spec">V8 Twin-Turbo <i></i> 665 PS</p>
+        </header>
+
+        <p class="showroom__status" aria-live="polite"></p>
+
+        <div class="showroom__dock">
+          <div class="showroom__paints" role="radiogroup" aria-label="Paint colour">
+            <button type="button" role="radio" aria-checked="false" data-paint="black" style="--sw:#0d0e10"><i></i><span>Obsidian Black</span></button>
+            <button type="button" role="radio" aria-checked="true" data-paint="green" style="--sw:#123c2b"><i></i><span>British Racing Green</span></button>
+            <button type="button" role="radio" aria-checked="false" data-paint="yellow" style="--sw:#d9a521"><i></i><span>Golden Yellow</span></button>
+          </div>
+          <div class="showroom__drive">
+            <button type="button" class="drive-key drive-key--s" data-key="s"><kbd>S</kbd><span>Start engine</span></button>
+            <button type="button" class="drive-key drive-key--a" data-key="a" hidden><kbd>A</kbd><span>Accelerate</span></button>
+            <button type="button" class="drive-key drive-key--b" data-key="b" hidden><kbd>B</kbd><span>Brake</span></button>
+          </div>
+          <p class="showroom__hint" data-hint="view">Drag to rotate <i></i> Scroll to zoom <i></i> Double-click to reset</p>
+          <p class="showroom__hint" data-hint="drive" hidden>Hold A to accelerate <i></i> Hold B to brake</p>
+        </div>
+
+        <button type="button" class="showroom__mute" aria-pressed="false" aria-label="Mute engine sound" hidden>
+          <svg viewBox="0 0 24 24" class="on"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg>
+          <svg viewBox="0 0 24 24" class="off"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M16 9.5l5 5M21 9.5l-5 5"/></svg>
+        </button>
+
+        <p class="showroom__credit">3D model: <a href="https://sketchfab.com/3d-models/2025-aston-martin-vantage-3667b1c93a784cb9b55f4ea3f7ba1aec" target="_blank" rel="noopener">“2025 Aston Martin Vantage”</a> by Ddiaz Design, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a></p>
+      </div>
+    </div>
+    <div class="project__text">
+      <div class="heading" data-reveal>
+        <span class="ghost ghost--num" aria-hidden="true">/03</span>
+        <h2>GearShift.</h2>
+      </div>
+      <p class="project__tag" data-reveal style="--d:.12s">“An Aston Martin showroom in your pocket”</p>
+      <span class="accent-line" data-reveal="line" style="--d:.22s"></span>
+      <p class="project__desc" data-reveal style="--d:.3s">A native Android app in Java for browsing, comparing and shortlisting Aston Martins, in a cinematic light and dark interface. A front-end demo built on sample data.</p>
+      <a class="project__link" data-reveal style="--d:.38s" href="https://github.com/AayuShen/gearshift-aston-martin-showroom" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+    </div>
+  </section>
+
+  <!-- P/10 — PROJECT 03 DETAIL: GearShift -->
+  <section class="page detail detail--gs" id="p3-detail" data-project="03">
+    <div class="page-label"><span>P/ 10</span><i></i><span>GearShift</span></div>
+    <div class="detail__text">
+      <h3 class="detail__title" data-reveal>Designed to feel cinematic.</h3>
+      <p class="detail__sub" data-reveal style="--d:.08s">Android · Java · Material Components</p>
+      <ol class="steps">
+        <li data-reveal data-screen="0" style="--d:.15s"><span class="steps__icon"><svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="16" rx="2"/><path d="M5 9h14M5 15h14"/></svg></span><b>1.</b><small>Scroll-driven showroom in five scenes</small></li>
+        <li data-reveal data-screen="3" style="--d:.22s"><span class="steps__icon"><svg viewBox="0 0 24 24"><path d="M19 12a7 7 0 1 1-2.05-4.95"/><path d="M19 4v4h-4"/></svg></span><b>2.</b><small>Swipe-to-rotate multi-angle viewer</small></li>
+        <li data-reveal data-screen="2" style="--d:.29s"><span class="steps__icon"><svg viewBox="0 0 24 24"><path d="M5 8h14M5 16h14"/><circle cx="9" cy="8" r="2"/><circle cx="15" cy="16" r="2"/></svg></span><b>3.</b><small>Search, filters and sorting</small></li>
+        <li data-reveal data-screen="5" style="--d:.36s"><span class="steps__icon"><svg viewBox="0 0 24 24"><path d="M12 19s-7-4.4-7-9.5A3.8 3.8 0 0 1 12 7a3.8 3.8 0 0 1 7 2.5C19 14.6 12 19 12 19z"/></svg></span><b>4.</b><small>Favourites saved on the device</small></li>
+      </ol>
+      <p data-reveal style="--d:.42s">The home screen plays like a film as you scroll: parallax, titles that ease into place, a car that turns with the scroll and animated performance gauges. Every car has a multi-angle viewer, specs, colour options and pricing, in light and dark themes.</p>
+      <p data-reveal style="--d:.48s">There is no backend: the catalogue is sample data, and the app ships as an APK on GitHub. Not affiliated with Aston Martin.</p>
+      <p class="detail__stack" data-reveal style="--d:.54s">Java 17 · Android SDK · Material Components · RecyclerView · Glide · custom views</p>
+    </div>
+    <!-- a 3D carousel of real app screens; gearshift.js drives it -->
+    <div class="detail__media gs-tour" data-reveal="photo">
+      <div class="gs-tour__stage">
+        <span class="lstrip lstrip--gs" aria-hidden="true"><i></i></span>
+        <figure class="gs-shot" data-name="Showroom"><img src="assets/gearshift/showroom.png" alt="GearShift showroom: a green DB12 on a mountain pass, 'Beyond the ordinary'" loading="lazy"><img class="gs-shot__dark" src="assets/gearshift/dark-showroom.png" alt="" loading="lazy"></figure>
+        <figure class="gs-shot" data-name="Performance"><img src="assets/gearshift/performance.png" alt="GearShift performance scene with animated gauges" loading="lazy"><img class="gs-shot__dark" src="assets/gearshift/dark-performance.png" alt="" loading="lazy"></figure>
+        <figure class="gs-shot" data-name="Explore"><img src="assets/gearshift/explore.png" alt="GearShift explore screen with search, filter chips and a DB12 listing" loading="lazy"><img class="gs-shot__dark" src="assets/gearshift/dark-explore.png" alt="" loading="lazy"></figure>
+        <figure class="gs-shot" data-name="Car details"><img src="assets/gearshift/details.png" alt="GearShift car details: a green DB12 with front, left, right and top views and its price" loading="lazy"></figure>
+        <figure class="gs-shot" data-name="Specs"><img src="assets/gearshift/details-specs.png" alt="GearShift spec cards and torque curve for the DB12" loading="lazy"></figure>
+        <figure class="gs-shot" data-name="Favourites"><img src="assets/gearshift/favourites.png" alt="GearShift favourites with compare and book a test drive" loading="lazy"></figure>
+        <figure class="gs-shot" data-name="Models"><img src="assets/gearshift/models.png" alt="GearShift model discovery with the Vantage" loading="lazy"><img class="gs-shot__dark" src="assets/gearshift/dark-models.png" alt="" loading="lazy"></figure>
+      </div>
+      <div class="gs-tour__bar">
+        <p class="gs-tour__cap"><span class="gs-tour__num">01 / 07</span><i></i><b class="gs-tour__name">Showroom</b></p>
+        <div class="gs-tour__dots" role="tablist" aria-label="App screens"></div>
+        <button class="gs-tour__theme" type="button" aria-pressed="false" aria-label="Switch app screens to dark theme">
+          <svg viewBox="0 0 24 24" class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+          <svg viewBox="0 0 24 24" class="moon"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+          <span class="gs-tour__knob"></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ P/11 — CONTACT ============ -->
+  <section class="page contact" id="contact" data-label="Contact">
+    <div class="page-label"><span>P/ 11</span><i></i><span>Contact</span></div>
+    <div class="contact__inner">
+      <div class="heading contact__heading" data-reveal>
+        <span class="ghost" aria-hidden="true" data-parallax="-0.1">Contact.</span>
+        <h2>Let's talk.</h2>
+        <!-- cheering milk & mocha; its bubble pops up on scroll-in and on hover, like the other bears -->
+        <span class="contact-emoji talker" aria-hidden="true">
+          <img src="assets/contact-emoji.webp" alt="" width="439" height="325">
+          <span class="talk-bubble"><b>Don't ghost me</b></span>
+        </span>
+      </div>
+      <p class="contact__lede" data-reveal style="--d:.12s">Open to internships and projects in AI and machine learning. The quickest way to reach me is email.</p>
+
+      <ul class="contact__list">
+        <li data-reveal style="--d:.2s">
+          <button class="contact__row" type="button" data-copy="aayushen762@outlook.com" aria-label="Copy my email address">
+            <span class="contact__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M3.5 7l8.5 6.5L20.5 7"/></svg></span>
+            <span class="contact__label" data-t="Email">Email</span>
+            <span class="contact__hint" aria-live="polite">Copy</span>
+            <i class="contact__line" aria-hidden="true"></i>
+          </button>
+        </li>
+        <li data-reveal style="--d:.28s">
+          <a class="contact__row" href="https://www.linkedin.com/in/aayush-shenday-889706405/" target="_blank" rel="noopener" aria-label="LinkedIn profile (opens in a new tab)">
+            <span class="contact__icon" aria-hidden="true"><svg viewBox="0 0 24 24" class="fill"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></span>
+            <span class="contact__label" data-t="LinkedIn">LinkedIn</span>
+            <span class="contact__hint">Open &#8599;</span>
+            <i class="contact__line" aria-hidden="true"></i>
+          </a>
+        </li>
+        <li data-reveal style="--d:.36s">
+          <a class="contact__row" href="https://github.com/AayuShen" target="_blank" rel="noopener" aria-label="GitHub profile (opens in a new tab)">
+            <span class="contact__icon" aria-hidden="true"><svg viewBox="0 0 24 24" class="fill"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></span>
+            <span class="contact__label" data-t="GitHub">GitHub</span>
+            <span class="contact__hint">Open &#8599;</span>
+            <i class="contact__line" aria-hidden="true"></i>
+          </a>
+        </li>
+      </ul>
+
+      <div class="contact__foot" data-reveal style="--d:.44s">
+        <a class="contact__mailto" href="mailto:aayushen762@outlook.com">or write to me directly</a>
+        <a class="contact__top" href="#cover">Back to top <span aria-hidden="true">&#8593;</span></a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- minimal project indicator: shows while you are inside the project showcase (showcase.js) -->
+<nav class="prail" aria-label="Projects">
+  <span class="prail__num" aria-hidden="true"><span class="prail__digits"><b>01</b><b>02</b><b>03</b></span></span>
+  <span class="prail__track" aria-hidden="true"><i class="prail__fill"></i></span>
+  <a class="prail__tick" href="#p1" data-i="0"><span>SCoPe</span></a>
+  <a class="prail__tick" href="#p2" data-i="1"><span>VoicePulse</span></a>
+  <a class="prail__tick" href="#p3" data-i="2"><span>GearShift</span></a>
+  <span class="prail__name" aria-hidden="true">SCoPe</span>
+</nav>
+
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="main.js"></script>
+<script src="scope.js"></script>
+<script src="gearshift.js"></script>
+<script src="showcase.js"></script>
+<script src="nav.js"></script>
+<script src="contact.js"></script>
+<script src="voicepulse-hero.js"></script>
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+  }
+}
+</script>
+<script type="module" src="showroom/showroom.js"></script>
+</body>
+</html>
