@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600;700&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 
@@ -57,10 +57,10 @@
     <a class="cover__scroll" href="#intro" aria-label="Scroll to introduction"><span></span></a>
     <span class="cover-emoji talker talker--hover" aria-hidden="true">
       <span class="cover-emoji__art">
-        <img class="cover-emoji__bear" src="assets/cover-emoji.webp" alt="" width="316" height="256">
-        <img class="cover-emoji__fx cover-emoji__hi" src="assets/cover-fx-hi.webp" alt="" width="96" height="71">
-        <img class="cover-emoji__fx cover-emoji__note-p" src="assets/cover-fx-pink.webp" alt="" width="46" height="43">
-        <img class="cover-emoji__fx cover-emoji__note-y" src="assets/cover-fx-yellow.webp" alt="" width="42" height="44">
+        <img class="cover-emoji__bear" src="assets/emotes/cover-emoji.webp" alt="" width="316" height="256">
+        <img class="cover-emoji__fx cover-emoji__hi" src="assets/emotes/cover-fx-hi.webp" alt="" width="96" height="71">
+        <img class="cover-emoji__fx cover-emoji__note-p" src="assets/emotes/cover-fx-pink.webp" alt="" width="46" height="43">
+        <img class="cover-emoji__fx cover-emoji__note-y" src="assets/emotes/cover-fx-yellow.webp" alt="" width="42" height="44">
       </span>
       <span class="talk-bubble"><b>Sup, scroll down :D</b></span>
     </span>
@@ -75,7 +75,7 @@
         <span class="ghost" aria-hidden="true" data-parallax="-0.12">Hello!</span>
         <h2>Hello!</h2>
         <span class="hi-emoji talker" aria-hidden="true">
-          <img src="assets/hi-emoji.webp" alt="" width="128" height="128">
+          <img src="assets/emotes/hi-emoji.webp" alt="" width="128" height="128">
           <!-- little comic "waving" marks beside the board, shown on hover -->
           <span class="talk-bubble"><b>Lookin' good mate</b></span>
           <svg class="hi-emoji__marks" viewBox="0 0 128 128"><path d="M26 64l-9-7M24 74l-11-2M108 58l9-8M111 68l11-3"/></svg>
@@ -93,7 +93,7 @@
       </p>
     </div>
 
-    <!-- PHOTO: replace this placeholder with <img class="intro__photo" src="assets/photo.png" alt="Aayush Shenday"> (transparent cut-out works best) -->
+    <!-- PHOTO: replace this placeholder with <img class="intro__photo" src="assets/images/photo.png" alt="Aayush Shenday"> (transparent cut-out works best) -->
     <div class="intro__media" data-reveal="photo">
       <div class="placeholder placeholder--photo"><span>Your photo</span></div>
     </div>
@@ -111,8 +111,8 @@
         <a class="resume-dl talker" href="https://drive.google.com/uc?export=download&id=1TBKc2VFxb67Yhy4ZIylkAlyyLqcv-fdq" download aria-label="Download my resume (PDF)">
           <!-- the same picture twice: the body, and the arm + arrow cut out so it can wave on its own -->
           <span class="bear" aria-hidden="true">
-            <img class="bear__body" src="assets/resume-emoji.webp" alt="" width="128" height="128">
-            <img class="bear__arm" src="assets/resume-emoji.webp" alt="" width="128" height="128">
+            <img class="bear__body" src="assets/emotes/resume-emoji.webp" alt="" width="128" height="128">
+            <img class="bear__arm" src="assets/emotes/resume-emoji.webp" alt="" width="128" height="128">
             <svg class="bear__star bear__star--1" viewBox="0 0 20 20"><path d="M10 0c.8 5.2 4.8 9.2 10 10-5.2.8-9.2 4.8-10 10-.8-5.2-4.8-9.2-10-10 5.2-.8 9.2-4.8 10-10z"/></svg>
             <svg class="bear__star bear__star--2" viewBox="0 0 20 20"><path d="M10 0c.8 5.2 4.8 9.2 10 10-5.2.8-9.2 4.8-10 10-.8-5.2-4.8-9.2-10-10 5.2-.8 9.2-4.8 10-10z"/></svg>
             <svg class="bear__star bear__star--3" viewBox="0 0 20 20"><path d="M10 0c.8 5.2 4.8 9.2 10 10-5.2.8-9.2 4.8-10 10-.8-5.2-4.8-9.2-10-10 5.2-.8 9.2-4.8 10-10z"/></svg>
@@ -127,7 +127,7 @@
         <h3 class="block__title block__title--emote">Achievements
           <!-- animated milk-bear emote; a "GG!" bubble pops up on hover only -->
           <span class="award-emote talker" aria-hidden="true">
-            <img src="assets/gg-emoji.webp" alt="" width="96" height="96">
+            <img src="assets/emotes/gg-emoji.webp" alt="" width="96" height="96">
             <span class="talk-bubble"><b>GG!</b></span>
           </span>
         </h3>
@@ -148,7 +148,7 @@
         <h3 class="block__title block__title--lg block__title--emote">Experiences
           <!-- animated milk-bear emote (background cut out); "Grinding fr" bubble, shown on scroll-in and hover -->
           <span class="award-emote award-emote--wide talker" aria-hidden="true">
-            <img src="assets/exp-emoji.webp" alt="" width="297" height="236">
+            <img src="assets/emotes/exp-emoji.webp" alt="" width="297" height="236">
             <span class="talk-bubble"><b>Grinding fr</b></span>
           </span>
         </h3>
@@ -260,7 +260,7 @@
       <span class="ghost" aria-hidden="true" data-parallax="-0.1">Projects.</span>
       <h2>Projects.</h2>
       <span class="milk-emoji talker" aria-hidden="true">
-        <img src="assets/milk-emoji.gif" alt="" width="200" height="158">
+        <img src="assets/emotes/milk-emoji.gif" alt="" width="200" height="158">
         <span class="talk-bubble"><b>Vibing to code</b></span>
       </span>
     </div>
@@ -413,11 +413,11 @@
         <span class="vp-tour__strip"><i class="vp-tour__fill"></i><i class="vp-tour__head"></i></span>
       </div>
       <div class="vp-tour__stage">
-        <figure class="vp-win vp-shot" data-name="Upload" data-route="/upload" style="--pan:-38.9%"><div class="vp-win__bar"><i></i><i></i><i></i><span>localhost:5173/upload</span></div><div class="vp-win__view"><img src="assets/voicepulse/upload.webp" alt="VoicePulse upload screen: customers with their call recordings, each processed to 100%" width="1210" height="1300" loading="lazy"></div></figure>
-        <figure class="vp-win vp-shot" data-name="Dashboard" data-route="/" style="--pan:-42%"><div class="vp-win__bar"><i></i><i></i><i></i><span>localhost:5173/</span></div><div class="vp-win__view"><img src="assets/voicepulse/dashboard.webp" alt="VoicePulse dashboard: calls analysed, average confidence 0.933, sentiment distribution, heatmap and weekly donut chart" width="1210" height="1370" loading="lazy"></div></figure>
-        <figure class="vp-win vp-shot" data-name="Graphs" data-route="/graphs" style="--pan:-51.1%"><div class="vp-win__bar"><i></i><i></i><i></i><span>localhost:5173/graphs</span></div><div class="vp-win__view"><img src="assets/voicepulse/graphs.webp" alt="VoicePulse graphs: sentiment distribution, weekly trend, this week's donut chart and topic distribution" width="1210" height="1625" loading="lazy"></div></figure>
-        <figure class="vp-win vp-shot" data-name="Customer Intel" data-route="/customers" style="--pan:-15.8%"><div class="vp-win__bar"><i></i><i></i><i></i><span>localhost:5173/customers</span></div><div class="vp-win__view"><img src="assets/voicepulse/intel.webp" alt="VoicePulse customer intel: each customer's calls, average score, last call and feedback tags" width="1210" height="943" loading="lazy"></div></figure>
-        <figure class="vp-win vp-shot" data-name="Agents" data-route="/agents" style="--pan:-10.9%"><div class="vp-win__bar"><i></i><i></i><i></i><span>localhost:5173/agents</span></div><div class="vp-win__view"><img src="assets/voicepulse/agents.webp" alt="VoicePulse agent performance: call-by-call tag, score, agent and customer talk ratio and duration" width="1210" height="891" loading="lazy"></div></figure>
+        <figure class="vp-win vp-shot" data-name="Upload" data-route="/upload" style="--pan:-38.9%"><div class="vp-win__bar"><i></i><i></i><i></i><span>localhost:5173/upload</span></div><div class="vp-win__view"><img src="assets/projects/voicepulse/upload.webp" alt="VoicePulse upload screen: customers with their call recordings, each processed to 100%" width="1210" height="1300" loading="lazy"></div></figure>
+        <figure class="vp-win vp-shot" data-name="Dashboard" data-route="/" style="--pan:-42%"><div class="vp-win__bar"><i></i><i></i><i></i><span>localhost:5173/</span></div><div class="vp-win__view"><img src="assets/projects/voicepulse/dashboard.webp" alt="VoicePulse dashboard: calls analysed, average confidence 0.933, sentiment distribution, heatmap and weekly donut chart" width="1210" height="1370" loading="lazy"></div></figure>
+        <figure class="vp-win vp-shot" data-name="Graphs" data-route="/graphs" style="--pan:-51.1%"><div class="vp-win__bar"><i></i><i></i><i></i><span>localhost:5173/graphs</span></div><div class="vp-win__view"><img src="assets/projects/voicepulse/graphs.webp" alt="VoicePulse graphs: sentiment distribution, weekly trend, this week's donut chart and topic distribution" width="1210" height="1625" loading="lazy"></div></figure>
+        <figure class="vp-win vp-shot" data-name="Customer Intel" data-route="/customers" style="--pan:-15.8%"><div class="vp-win__bar"><i></i><i></i><i></i><span>localhost:5173/customers</span></div><div class="vp-win__view"><img src="assets/projects/voicepulse/intel.webp" alt="VoicePulse customer intel: each customer's calls, average score, last call and feedback tags" width="1210" height="943" loading="lazy"></div></figure>
+        <figure class="vp-win vp-shot" data-name="Agents" data-route="/agents" style="--pan:-10.9%"><div class="vp-win__bar"><i></i><i></i><i></i><span>localhost:5173/agents</span></div><div class="vp-win__view"><img src="assets/projects/voicepulse/agents.webp" alt="VoicePulse agent performance: call-by-call tag, score, agent and customer talk ratio and duration" width="1210" height="891" loading="lazy"></div></figure>
       </div>
       <p class="vp-tour__cap"><span class="vp-tour__num">01 / 05</span><i></i><b class="vp-tour__name">Upload</b></p>
     </div>
@@ -503,13 +503,13 @@
     <div class="detail__media gs-tour" data-reveal="photo">
       <div class="gs-tour__stage">
         <span class="lstrip lstrip--gs" aria-hidden="true"><i></i></span>
-        <figure class="gs-shot" data-name="Showroom"><img src="assets/gearshift/showroom.png" alt="GearShift showroom: a green DB12 on a mountain pass, 'Beyond the ordinary'" loading="lazy"><img class="gs-shot__dark" src="assets/gearshift/dark-showroom.png" alt="" loading="lazy"></figure>
-        <figure class="gs-shot" data-name="Performance"><img src="assets/gearshift/performance.png" alt="GearShift performance scene with animated gauges" loading="lazy"><img class="gs-shot__dark" src="assets/gearshift/dark-performance.png" alt="" loading="lazy"></figure>
-        <figure class="gs-shot" data-name="Explore"><img src="assets/gearshift/explore.png" alt="GearShift explore screen with search, filter chips and a DB12 listing" loading="lazy"><img class="gs-shot__dark" src="assets/gearshift/dark-explore.png" alt="" loading="lazy"></figure>
-        <figure class="gs-shot" data-name="Car details"><img src="assets/gearshift/details.png" alt="GearShift car details: a green DB12 with front, left, right and top views and its price" loading="lazy"></figure>
-        <figure class="gs-shot" data-name="Specs"><img src="assets/gearshift/details-specs.png" alt="GearShift spec cards and torque curve for the DB12" loading="lazy"></figure>
-        <figure class="gs-shot" data-name="Favourites"><img src="assets/gearshift/favourites.png" alt="GearShift favourites with compare and book a test drive" loading="lazy"></figure>
-        <figure class="gs-shot" data-name="Models"><img src="assets/gearshift/models.png" alt="GearShift model discovery with the Vantage" loading="lazy"><img class="gs-shot__dark" src="assets/gearshift/dark-models.png" alt="" loading="lazy"></figure>
+        <figure class="gs-shot" data-name="Showroom"><img src="assets/projects/gearshift/showroom.png" alt="GearShift showroom: a green DB12 on a mountain pass, 'Beyond the ordinary'" loading="lazy"><img class="gs-shot__dark" src="assets/projects/gearshift/dark-showroom.png" alt="" loading="lazy"></figure>
+        <figure class="gs-shot" data-name="Performance"><img src="assets/projects/gearshift/performance.png" alt="GearShift performance scene with animated gauges" loading="lazy"><img class="gs-shot__dark" src="assets/projects/gearshift/dark-performance.png" alt="" loading="lazy"></figure>
+        <figure class="gs-shot" data-name="Explore"><img src="assets/projects/gearshift/explore.png" alt="GearShift explore screen with search, filter chips and a DB12 listing" loading="lazy"><img class="gs-shot__dark" src="assets/projects/gearshift/dark-explore.png" alt="" loading="lazy"></figure>
+        <figure class="gs-shot" data-name="Car details"><img src="assets/projects/gearshift/details.png" alt="GearShift car details: a green DB12 with front, left, right and top views and its price" loading="lazy"></figure>
+        <figure class="gs-shot" data-name="Specs"><img src="assets/projects/gearshift/details-specs.png" alt="GearShift spec cards and torque curve for the DB12" loading="lazy"></figure>
+        <figure class="gs-shot" data-name="Favourites"><img src="assets/projects/gearshift/favourites.png" alt="GearShift favourites with compare and book a test drive" loading="lazy"></figure>
+        <figure class="gs-shot" data-name="Models"><img src="assets/projects/gearshift/models.png" alt="GearShift model discovery with the Vantage" loading="lazy"><img class="gs-shot__dark" src="assets/projects/gearshift/dark-models.png" alt="" loading="lazy"></figure>
       </div>
       <div class="gs-tour__bar">
         <p class="gs-tour__cap"><span class="gs-tour__num">01 / 07</span><i></i><b class="gs-tour__name">Showroom</b></p>
@@ -532,7 +532,7 @@
         <h2>Let's talk.</h2>
         <!-- cheering milk & mocha; its bubble pops up on scroll-in and on hover, like the other bears -->
         <span class="contact-emoji talker" aria-hidden="true">
-          <img src="assets/contact-emoji.webp" alt="" width="439" height="325">
+          <img src="assets/emotes/contact-emoji.webp" alt="" width="439" height="325">
           <span class="talk-bubble"><b>Don't ghost me</b></span>
         </span>
       </div>
@@ -585,13 +585,13 @@
 </nav>
 
 <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
-<script src="main.js"></script>
-<script src="scope.js"></script>
-<script src="gearshift.js"></script>
-<script src="showcase.js"></script>
-<script src="nav.js"></script>
-<script src="contact.js"></script>
-<script src="voicepulse-hero.js"></script>
+<script src="js/main.js"></script>
+<script src="js/scope.js"></script>
+<script src="js/gearshift.js"></script>
+<script src="js/showcase.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/contact.js"></script>
+<script src="js/voicepulse-hero.js"></script>
 <script type="importmap">
 {
   "imports": {
@@ -600,6 +600,6 @@
   }
 }
 </script>
-<script type="module" src="showroom/showroom.js"></script>
+<script type="module" src="js/showroom/showroom.js"></script>
 </body>
 </html>

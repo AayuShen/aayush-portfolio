@@ -83,19 +83,32 @@ When you change the site, keep the CSP in step:
 ## Project layout
 
 ```
-index.html            the whole page
-styles.css            all styles
-main.js               scroll effects, reveals, cover bubble, bear speech bubbles
-nav.js                the navbar: glow, dropdown, section tracking
-contact.js            copy-email button and the bouncing background balls
-scope.js              SCoPe planning animation
-voicepulse-hero.js    VoicePulse generative hero
-gearshift.js          GearShift screenshot carousel
-showcase.js           project pages: rail, VoicePulse screen tour
-showroom/             the Three.js 3D showroom (car, stage, effects, engine audio)
-assets/               images, emotes, the 3D model, project screenshots
-favicon.*             site icons
-_headers              security headers for Cloudflare Pages
+index.html                  the whole page
+_headers                    security headers for Cloudflare Pages
+favicon.*, apple-touch-icon.png
+                            site icons (kept at the top level, where browsers look for them)
+
+css/
+  styles.css                all styles
+
+js/
+  main.js                   scroll effects, reveals, cover bubble, bear speech bubbles
+  nav.js                    the navbar: glow, dropdown, section tracking
+  contact.js                copy-email button and the bouncing background balls
+  scope.js                  SCoPe planning animation
+  voicepulse-hero.js        VoicePulse generative hero
+  gearshift.js              GearShift screenshot carousel
+  showcase.js               project pages: rail, VoicePulse screen tour
+  showroom/                 the Three.js 3D showroom (car, stage, effects, engine audio)
+
+assets/
+  emotes/                   the bear emotes the site uses (animated WebP, transparent)
+    standalone/             every bear as a plain file: animated GIFs, and PNGs for the two still ones
+  models/vantage.glb        the 3D car (see Credits for its licence)
+  projects/
+    scope/                  SCoPe artwork
+    voicepulse/             VoicePulse app screenshots
+    gearshift/              GearShift app screenshots and demo GIF
 ```
 
 ## Credits
