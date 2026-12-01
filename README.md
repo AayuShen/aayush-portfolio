@@ -95,6 +95,7 @@ showcase.js           project pages: rail, VoicePulse screen tour
 showroom/             the Three.js 3D showroom (car, stage, effects, engine audio)
 assets/               images, emotes, the 3D model, project screenshots
 favicon.*             site icons
+_headers              security headers for Cloudflare Pages
 ```
 
 ## Credits
