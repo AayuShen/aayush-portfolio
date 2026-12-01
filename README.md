@@ -60,6 +60,26 @@ Notes:
 - Pages allows files up to 25 MiB each. The largest file here is about 5 MB.
 - To use your own domain, open the Pages project and go to **Custom domains**.
 
+## Security headers
+
+[`_headers`](_headers) tells Cloudflare Pages to send these with every page:
+
+- **HTTPS only** (`Strict-Transport-Security`)
+- **No framing** by other sites (`X-Frame-Options`, `frame-ancestors`)
+- **No file-type guessing** (`X-Content-Type-Options`)
+- **Less referrer leakage** (`Referrer-Policy`)
+- **Camera, microphone, location, payments and USB switched off** (`Permissions-Policy`)
+- **A Content Security Policy** that only lets the page load scripts, styles, fonts and images from this site and the few places it really uses: unpkg and jsDelivr for Lenis, Three.js and the tool icons, Google Fonts, and Google Drive for the certificate preview
+
+When you change the site, keep the CSP in step:
+
+- **The inline import map is allowed by its hash.** If you edit the `<script type="importmap">` block in `index.html`, the 3D showroom stops loading until you update the two `sha256-…` values in `_headers`. They are the hash of the block's text with LF and with CRLF line endings.
+- **Adding a new outside source** (another CDN, an analytics script, an embedded video) means adding its host to the right directive in `_headers`.
+- **Cloudflare Web Analytics** injects a script from `static.cloudflareinsights.com`. If you turn it on, add that host to `script-src` and `https://cloudflareinsights.com` to `connect-src`.
+- **If something breaks after a deploy**, rename `Content-Security-Policy` to `Content-Security-Policy-Report-Only` in `_headers` and push. The policy then only logs problems in the browser console instead of blocking them.
+
+`python -m http.server` ignores `_headers`, so the local preview runs without these headers.
+
 ## Project layout
 
 ```
